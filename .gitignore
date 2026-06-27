@@ -1,0 +1,7 @@
+bb_test
+bb_test_asan
+bb_test_tsan
+bb_buggy_tsan
+benchmark
+*.o
+*.out
